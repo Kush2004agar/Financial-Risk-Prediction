@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pandas
+openpyxl
+pydantic
+pydantic-settings
+langgraph
+pypdf
+requests
+sentence-transformers
